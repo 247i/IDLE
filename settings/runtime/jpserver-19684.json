@@ -1,0 +1,13 @@
+{
+  "base_url": "/",
+  "hostname": "localhost",
+  "password": false,
+  "pid": 19684,
+  "port": 8888,
+  "root_dir": "D:\\Z\\Apps\\IDLE\\notebooks",
+  "secure": false,
+  "sock": "",
+  "token": "3df13d850645fb91263e523795847124d29741408fb4408b",
+  "url": "http://localhost:8888/",
+  "version": "2.20.0"
+}
